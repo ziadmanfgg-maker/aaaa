@@ -1,1 +1,1 @@
-include-definition-zshops-capacity.trycloudflare.com
+academy-vacuum-supervision-web.trycloudflare.com
