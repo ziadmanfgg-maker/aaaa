@@ -1,1 +1,1 @@
-plot-rica-soon-hobbies.trycloudflare.com
+api.trycloudflare.com
