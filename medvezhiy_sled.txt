@@ -1,1 +1,1 @@
-plugins-wake-auto-cause.trycloudflare.com
+controllers-ericsson-laser-missile.trycloudflare.com
