@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-exclude-bras-lecture-aquatic.trycloudflare.com
-=======
-swap-measured-aircraft-achievement.trycloudflare.com
->>>>>>> Stashed changes
+api.trycloudflare.com
