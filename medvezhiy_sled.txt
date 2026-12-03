@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 oil-lowest-magic-sing.trycloudflare.com
+=======
+gotta-bloomberg-campbell-nickname.trycloudflare.com
+>>>>>>> Stashed changes
