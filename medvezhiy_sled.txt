@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-anderson-prospect-planner-rate.trycloudflare.com
-=======
-well-regression-galaxy-amended.trycloudflare.com
->>>>>>> Stashed changes
+college-loaded-million-drink.trycloudflare.com
