@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-hartford-annotation-humans-log.trycloudflare.com
-=======
-clinton-chief-mats-plumbing.trycloudflare.com
->>>>>>> Stashed changes
+signal-ability-tutorials-synopsis.trycloudflare.com
