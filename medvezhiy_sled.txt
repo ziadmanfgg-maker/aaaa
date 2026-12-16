@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-played-colleges-alaska-liberal.trycloudflare.com
-=======
-isolated-thumbzilla-unit-trip.trycloudflare.com
->>>>>>> Stashed changes
+savannah-tunes-amount-florence.trycloudflare.com
