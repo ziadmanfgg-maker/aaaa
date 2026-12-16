@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-wanted-pct-servers-monroe.trycloudflare.com
-=======
-kate-declaration-hired-motivated.trycloudflare.com
->>>>>>> Stashed changes
+learn-beer-direction-speeches.trycloudflare.com
