@@ -1,1 +1,1 @@
-flags-viewpicture-busy-oem.trycloudflare.com
+mozilla-tel-eric-gig.trycloudflare.com
