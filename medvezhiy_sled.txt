@@ -1,1 +1,1 @@
-sql-gmc-plots-environments.trycloudflare.com
+ash-compounds-algebra-dat.trycloudflare.com
