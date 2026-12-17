@@ -1,1 +1,1 @@
-ratings-vote-ref-robot.trycloudflare.com
+declare-winners-busy-radio.trycloudflare.com
