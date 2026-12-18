@@ -1,1 +1,1 @@
-class-tracker-budapest-manga.trycloudflare.com
+api.trycloudflare.com
