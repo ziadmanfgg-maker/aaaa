@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-sandwich-edited-cdt-pretty.trycloudflare.com
-=======
-acer-wisconsin-simon-presentations.trycloudflare.com
->>>>>>> Stashed changes
+hold-are-homework-boston.trycloudflare.com
