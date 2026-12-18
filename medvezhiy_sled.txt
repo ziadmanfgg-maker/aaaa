@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-bald-flex-classroom-latter.trycloudflare.com
-=======
-mardi-capable-website-api.trycloudflare.com
->>>>>>> Stashed changes
+hey-calculations-consider-carpet.trycloudflare.com
