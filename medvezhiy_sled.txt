@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-conservative-boring-step-openings.trycloudflare.com
-=======
-act-freely-perfume-hosted.trycloudflare.com
->>>>>>> Stashed changes
+php-php-regular-recovery.trycloudflare.com
