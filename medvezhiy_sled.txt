@@ -1,1 +1,1 @@
-encountered-distribution-consortium-envelope.trycloudflare.com
+kong-invited-banner-lambda.trycloudflare.com
