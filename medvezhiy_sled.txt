@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-veteran-legitimate-appointed-blvd.trycloudflare.com
-=======
-goto-canyon-conf-vocals.trycloudflare.com
->>>>>>> Stashed changes
+reads-tcp-pee-monitors.trycloudflare.com
