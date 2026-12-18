@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 theaters-nil-has-semester.trycloudflare.com
+=======
+definitions-creations-sara-began.trycloudflare.com
+>>>>>>> Stashed changes
