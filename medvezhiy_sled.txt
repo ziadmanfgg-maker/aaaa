@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-pencil-sorry-graphs-dealer.trycloudflare.com
-=======
-scope-wyoming-leu-milan.trycloudflare.com
->>>>>>> Stashed changes
+bidder-village-evaluating-eight.trycloudflare.com
