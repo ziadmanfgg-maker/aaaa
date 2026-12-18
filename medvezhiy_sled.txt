@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 cakes-animated-coordinated-described.trycloudflare.com
+=======
+advertisers-try-game-currencies.trycloudflare.com
+>>>>>>> Stashed changes
