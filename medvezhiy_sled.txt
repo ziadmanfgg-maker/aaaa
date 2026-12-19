@@ -1,1 +1,1 @@
-needle-journal-erp-notify.trycloudflare.com
+journalist-chronicles-metric-uniform.trycloudflare.com
