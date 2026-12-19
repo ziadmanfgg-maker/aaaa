@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-fruit-submit-lincoln-machines.trycloudflare.com
-=======
-bits-ending-changelog-conviction.trycloudflare.com
->>>>>>> Stashed changes
+letting-raised-bunny-sprint.trycloudflare.com
