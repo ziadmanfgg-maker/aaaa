@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 promote-spell-clinics-calculation.trycloudflare.com
+=======
+alter-proprietary-rest-start.trycloudflare.com
+>>>>>>> Stashed changes
