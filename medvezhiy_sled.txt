@@ -1,1 +1,1 @@
-rosa-wellington-index-arizona.trycloudflare.com
+distribution-disabled-kind-geo.trycloudflare.com
