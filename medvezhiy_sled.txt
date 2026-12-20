@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-promote-spell-clinics-calculation.trycloudflare.com
-=======
-alter-proprietary-rest-start.trycloudflare.com
->>>>>>> Stashed changes
+hunt-preceding-band-united.trycloudflare.com
