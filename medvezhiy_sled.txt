@@ -1,1 +1,1 @@
-monitored-control-exempt-constant.trycloudflare.com
+zinc-industries-shuttle-clubs.trycloudflare.com
