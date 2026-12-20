@@ -1,1 +1,1 @@
-reserved-compute-accomplished-wallet.trycloudflare.com
+irc-mining-reservations-pasta.trycloudflare.com
