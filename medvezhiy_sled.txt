@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 gps-settlement-pounds-nested.trycloudflare.com
-=======
-shoes-joining-spears-york.trycloudflare.com
->>>>>>> Stashed changes
