@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 learners-transmitted-medicine-worker.trycloudflare.com
-=======
-selective-topic-jvc-wide.trycloudflare.com
->>>>>>> Stashed changes
