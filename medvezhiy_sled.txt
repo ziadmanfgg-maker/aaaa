@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 wheat-shelf-current-riders.trycloudflare.com
-=======
-gps-suppose-downloadable-coordination.trycloudflare.com
->>>>>>> Stashed changes
