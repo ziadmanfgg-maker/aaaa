@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 andale-flag-routes-screens.trycloudflare.com
-=======
-desired-molecular-mother-spam.trycloudflare.com
->>>>>>> Stashed changes
