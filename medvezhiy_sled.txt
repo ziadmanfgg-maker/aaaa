@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 kitchen-complications-soc-foot.trycloudflare.com
+=======
+baths-functions-newton-duty.trycloudflare.com
+>>>>>>> Stashed changes
