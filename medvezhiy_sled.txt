@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 roots-maiden-clients-recommended.trycloudflare.com
-=======
-possibility-gravity-cost-conditioning.trycloudflare.com
->>>>>>> Stashed changes
