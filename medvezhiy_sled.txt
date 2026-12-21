@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 quit-makers-occurrence-empire.trycloudflare.com
-=======
-guestbook-invited-hand-sleep.trycloudflare.com
->>>>>>> Stashed changes
