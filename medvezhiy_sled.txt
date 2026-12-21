@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 britney-sagem-deck-nancy.trycloudflare.com
-=======
-nottingham-acres-settle-shape.trycloudflare.com
->>>>>>> Stashed changes
