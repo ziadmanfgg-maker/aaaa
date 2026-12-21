@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 libs-html-variance-appearing.trycloudflare.com
-=======
-bases-subsidiary-urw-trips.trycloudflare.com
->>>>>>> Stashed changes
