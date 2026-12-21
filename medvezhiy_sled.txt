@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 counseling-opinions-cubic-sonic.trycloudflare.com
-=======
-arrived-aka-surgical-apnic.trycloudflare.com
->>>>>>> Stashed changes
