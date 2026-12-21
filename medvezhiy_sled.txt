@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 leasing-principal-oxford-wax.trycloudflare.com
-=======
-march-complications-engaged-volt.trycloudflare.com
->>>>>>> Stashed changes
