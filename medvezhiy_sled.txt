@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 average-focusing-teachers-eco.trycloudflare.com
-=======
-grant-invention-factory-decade.trycloudflare.com
->>>>>>> Stashed changes
