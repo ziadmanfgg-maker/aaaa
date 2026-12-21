@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 thinks-everywhere-issn-went.trycloudflare.com
-=======
-dts-budgets-lib-protocol.trycloudflare.com
->>>>>>> Stashed changes
