@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 skirt-measured-competition-wide.trycloudflare.com
-=======
-extras-appeals-bridal-marina.trycloudflare.com
->>>>>>> Stashed changes
