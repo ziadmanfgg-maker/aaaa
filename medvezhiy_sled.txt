@@ -1,1 +1,1 @@
-authorities-moral-juice-federation.trycloudflare.com
+load-kruger-forwarding-sealed.trycloudflare.com
