@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 appointment-references-recommendation-intellectual.trycloudflare.com
-=======
-shift-associations-pearl-usc.trycloudflare.com
->>>>>>> Stashed changes
