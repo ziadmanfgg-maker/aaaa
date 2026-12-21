@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 slow-days-new-packed.trycloudflare.com
-=======
-amplifier-compute-coordination-skating.trycloudflare.com
->>>>>>> Stashed changes
