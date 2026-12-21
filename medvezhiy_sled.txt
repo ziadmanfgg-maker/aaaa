@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 picking-direction-choice-persons.trycloudflare.com
-=======
-feeling-rhythm-train-tiger.trycloudflare.com
->>>>>>> Stashed changes
