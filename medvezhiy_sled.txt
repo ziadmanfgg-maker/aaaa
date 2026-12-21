@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 environmental-mustang-instant-trusted.trycloudflare.com
-=======
-omaha-gba-besides-perception.trycloudflare.com
->>>>>>> Stashed changes
