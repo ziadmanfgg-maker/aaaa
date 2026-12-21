@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 arthur-expressions-gis-targets.trycloudflare.com
-=======
-ethics-needs-common-nvidia.trycloudflare.com
->>>>>>> Stashed changes
