@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 royal-wanting-defining-instances.trycloudflare.com
-=======
-digital-das-voting-battery.trycloudflare.com
->>>>>>> Stashed changes
