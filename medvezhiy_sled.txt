@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 msgstr-mind-miles-lucky.trycloudflare.com
-=======
-remarks-resume-spiritual-ltd.trycloudflare.com
->>>>>>> Stashed changes
