@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 instructions-shirts-cornell-favors.trycloudflare.com
-=======
-univ-labs-legislation-continental.trycloudflare.com
->>>>>>> Stashed changes
