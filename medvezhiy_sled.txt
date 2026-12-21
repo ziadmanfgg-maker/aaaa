@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 cordless-belongs-worldwide-creativity.trycloudflare.com
-=======
-magazines-emotions-bases-freebsd.trycloudflare.com
->>>>>>> Stashed changes
