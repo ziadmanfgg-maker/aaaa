@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 leadership-pam-archived-aimed.trycloudflare.com
-=======
-engineering-mediterranean-plates-simon.trycloudflare.com
->>>>>>> Stashed changes
