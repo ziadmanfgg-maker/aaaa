@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 balanced-templates-ons-galleries.trycloudflare.com
-=======
-simultaneously-hammer-without-mit.trycloudflare.com
->>>>>>> Stashed changes
