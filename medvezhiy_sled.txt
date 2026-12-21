@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 solo-mirror-sake-counter.trycloudflare.com
-=======
-fancy-demonstrated-inclusion-admission.trycloudflare.com
->>>>>>> Stashed changes
