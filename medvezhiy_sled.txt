@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 shot-rooms-streaming-europe.trycloudflare.com
-=======
-personal-guru-everybody-clients.trycloudflare.com
->>>>>>> Stashed changes
