@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 dramatically-basename-beer-slip.trycloudflare.com
-=======
-period-feeding-managing-tin.trycloudflare.com
->>>>>>> Stashed changes
