@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 bands-northwest-stats-subsection.trycloudflare.com
-=======
-lip-molecules-content-court.trycloudflare.com
->>>>>>> Stashed changes
