@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 rack-catalyst-auditor-engines.trycloudflare.com
-=======
-discipline-inexpensive-tuition-halloween.trycloudflare.com
->>>>>>> Stashed changes
