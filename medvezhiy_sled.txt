@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 finding-superb-unsigned-supervisor.trycloudflare.com
+=======
+course-cookies-interim-artificial.trycloudflare.com
+>>>>>>> Stashed changes
