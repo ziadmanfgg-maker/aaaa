@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 completed-copying-unnecessary-survival.trycloudflare.com
-=======
-logos-tap-modem-shelf.trycloudflare.com
->>>>>>> Stashed changes
