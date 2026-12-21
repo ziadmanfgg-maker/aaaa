@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 guest-dimension-love-schema.trycloudflare.com
-=======
-justin-promotion-and-wilderness.trycloudflare.com
->>>>>>> Stashed changes
