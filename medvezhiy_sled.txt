@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 advances-deposits-complete-heroes.trycloudflare.com
-=======
-consumption-excluding-sold-newcastle.trycloudflare.com
->>>>>>> Stashed changes
