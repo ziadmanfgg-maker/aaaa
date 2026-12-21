@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 input-luxury-ground-tariff.trycloudflare.com
-=======
-tennis-harbour-equations-pickup.trycloudflare.com
->>>>>>> Stashed changes
