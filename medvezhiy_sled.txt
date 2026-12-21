@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 guest-holidays-protective-bottom.trycloudflare.com
+=======
+plugin-ide-unlock-alike.trycloudflare.com
+>>>>>>> Stashed changes
