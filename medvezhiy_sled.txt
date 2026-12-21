@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 ser-huge-another-previous.trycloudflare.com
-=======
-candy-encouraging-opposed-debian.trycloudflare.com
->>>>>>> Stashed changes
