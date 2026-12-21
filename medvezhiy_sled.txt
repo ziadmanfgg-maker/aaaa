@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 biographies-evolution-resort-ace.trycloudflare.com
-=======
-isp-rolling-maximum-guarantees.trycloudflare.com
->>>>>>> Stashed changes
