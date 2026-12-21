@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 grove-mom-interests-strange.trycloudflare.com
-=======
-detailed-san-exhibitions-productive.trycloudflare.com
->>>>>>> Stashed changes
