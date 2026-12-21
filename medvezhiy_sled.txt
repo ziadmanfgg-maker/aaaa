@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-hull-atomic-glasgow-assets.trycloudflare.com
-=======
-rose-raid-foam-circulation.trycloudflare.com
->>>>>>> Stashed changes
+permit-individuals-wav-consumer.trycloudflare.com
