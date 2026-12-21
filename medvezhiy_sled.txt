@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 rest-affects-periods-bonus.trycloudflare.com
-=======
-have-ratings-tiffany-robbie.trycloudflare.com
->>>>>>> Stashed changes
