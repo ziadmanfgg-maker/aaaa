@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 scratch-statements-willow-filter.trycloudflare.com
-=======
-delays-tops-approximate-exterior.trycloudflare.com
->>>>>>> Stashed changes
