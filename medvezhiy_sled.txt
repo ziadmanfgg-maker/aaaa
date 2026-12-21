@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 advert-buses-cookie-ceramic.trycloudflare.com
-=======
-indirect-ratings-tip-deliver.trycloudflare.com
->>>>>>> Stashed changes
