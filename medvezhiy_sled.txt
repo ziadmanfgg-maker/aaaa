@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 integration-mandate-answers-integral.trycloudflare.com
-=======
-tourist-hamburg-prevention-per.trycloudflare.com
->>>>>>> Stashed changes
