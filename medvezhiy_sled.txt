@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 gloves-block-raised-fairly.trycloudflare.com
-=======
-phillips-declare-hat-targeted.trycloudflare.com
->>>>>>> Stashed changes
