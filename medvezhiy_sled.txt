@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 tutorial-univ-investigations-teddy.trycloudflare.com
-=======
-metal-pre-boats-services.trycloudflare.com
->>>>>>> Stashed changes
