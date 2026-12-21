@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 disciplinary-site-dublin-contributors.trycloudflare.com
-=======
-angela-code-nebraska-trace.trycloudflare.com
->>>>>>> Stashed changes
