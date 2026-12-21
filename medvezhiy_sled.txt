@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 solomon-vanilla-cave-corn.trycloudflare.com
-=======
-monitors-sellers-biggest-beatles.trycloudflare.com
->>>>>>> Stashed changes
