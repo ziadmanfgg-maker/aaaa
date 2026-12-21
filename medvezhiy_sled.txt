@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 brussels-liver-riding-uploaded.trycloudflare.com
-=======
-trembl-allocation-indexes-forestry.trycloudflare.com
->>>>>>> Stashed changes
