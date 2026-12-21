@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 viii-pharmacy-manga-zone.trycloudflare.com
-=======
-dam-purpose-ambassador-showed.trycloudflare.com
->>>>>>> Stashed changes
