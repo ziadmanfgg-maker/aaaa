@@ -1,1 +1,1 @@
-bench-alcohol-shoes-reduce.trycloudflare.com
+applications-eddie-registration-adapter.trycloudflare.com
