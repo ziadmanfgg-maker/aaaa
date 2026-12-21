@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 corpus-indexes-performances-atm.trycloudflare.com
-=======
-neo-civil-receives-african.trycloudflare.com
->>>>>>> Stashed changes
