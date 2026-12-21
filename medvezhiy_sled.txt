@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 straight-upper-except-negotiation.trycloudflare.com
+=======
+celebrate-serve-transition-madrid.trycloudflare.com
+>>>>>>> Stashed changes
