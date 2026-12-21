@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-pittsburgh-kim-delivery-fixtures.trycloudflare.com
-=======
-residential-tolerance-norman-again.trycloudflare.com
->>>>>>> Stashed changes
+prescribed-cdna-consider-expansys.trycloudflare.com
