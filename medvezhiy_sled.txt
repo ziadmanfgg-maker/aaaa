@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 revision-suzuki-thrown-virtually.trycloudflare.com
-=======
-currencies-considers-assure-seeds.trycloudflare.com
->>>>>>> Stashed changes
