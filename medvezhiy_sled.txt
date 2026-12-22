@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 frontpage-mba-vertical-emperor.trycloudflare.com
-=======
-guides-pleased-exhibitions-fresh.trycloudflare.com
->>>>>>> Stashed changes
