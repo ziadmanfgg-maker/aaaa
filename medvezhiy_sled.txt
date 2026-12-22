@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 existing-jones-costa-qualification.trycloudflare.com
-=======
-cindy-sara-bio-lotus.trycloudflare.com
->>>>>>> Stashed changes
