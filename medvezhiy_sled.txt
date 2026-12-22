@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 navigate-fellow-typing-communication.trycloudflare.com
-=======
-colorado-burns-shown-letting.trycloudflare.com
->>>>>>> Stashed changes
