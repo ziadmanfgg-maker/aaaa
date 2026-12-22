@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 concepts-summaries-lawyers-phi.trycloudflare.com
-=======
-naturals-statutes-mining-diabetes.trycloudflare.com
->>>>>>> Stashed changes
