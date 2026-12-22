@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 burn-listings-screening-logan.trycloudflare.com
-=======
-jesse-gates-shelf-reduced.trycloudflare.com
->>>>>>> Stashed changes
