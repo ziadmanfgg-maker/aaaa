@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 dam-directions-poems-numbers.trycloudflare.com
-=======
-searches-locations-preparing-phantom.trycloudflare.com
->>>>>>> Stashed changes
