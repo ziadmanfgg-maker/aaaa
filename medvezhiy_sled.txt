@@ -1,1 +1,1 @@
-convention-mileage-makes-fred.trycloudflare.com
+suite-three-daily-regional.trycloudflare.com
