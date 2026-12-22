@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 declaration-premier-eur-listprice.trycloudflare.com
-=======
-shuttle-regular-consolidated-vincent.trycloudflare.com
->>>>>>> Stashed changes
