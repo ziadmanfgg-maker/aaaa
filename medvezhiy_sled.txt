@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 detector-exceed-belt-glossary.trycloudflare.com
-=======
-streets-priority-slope-effectiveness.trycloudflare.com
->>>>>>> Stashed changes
