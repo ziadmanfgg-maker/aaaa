@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 faculty-effectively-corner-clean.trycloudflare.com
-=======
-vatican-anne-gmc-plenty.trycloudflare.com
->>>>>>> Stashed changes
