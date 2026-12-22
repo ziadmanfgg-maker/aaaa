@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 checklist-rank-punk-dicke.trycloudflare.com
-=======
-build-spa-cylinder-sao.trycloudflare.com
->>>>>>> Stashed changes
