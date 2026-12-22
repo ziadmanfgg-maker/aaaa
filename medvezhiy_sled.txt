@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 announced-tear-horn-provider.trycloudflare.com
+=======
+web-coins-partnerships-angels.trycloudflare.com
+>>>>>>> Stashed changes
