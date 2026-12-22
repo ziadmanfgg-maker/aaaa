@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 literary-alternate-pipeline-lloyd.trycloudflare.com
-=======
-seeds-trainers-sonic-cas.trycloudflare.com
->>>>>>> Stashed changes
