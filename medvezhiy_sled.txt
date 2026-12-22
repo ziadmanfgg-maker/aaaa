@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 tours-camping-enforcement-pleased.trycloudflare.com
-=======
-instances-bennett-unix-honor.trycloudflare.com
->>>>>>> Stashed changes
