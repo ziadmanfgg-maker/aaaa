@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 response-gnu-gzip-moses.trycloudflare.com
+=======
+coated-discover-regards-tasks.trycloudflare.com
+>>>>>>> Stashed changes
