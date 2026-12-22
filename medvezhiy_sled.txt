@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 analytical-smith-variables-doll.trycloudflare.com
-=======
-hobby-checking-penalty-raw.trycloudflare.com
->>>>>>> Stashed changes
