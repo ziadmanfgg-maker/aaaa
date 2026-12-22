@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 bracket-awards-perhaps-hamilton.trycloudflare.com
-=======
-creates-division-howto-accordance.trycloudflare.com
->>>>>>> Stashed changes
