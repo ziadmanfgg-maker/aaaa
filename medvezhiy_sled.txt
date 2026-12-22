@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 comparable-gba-pot-citation.trycloudflare.com
-=======
-nations-simulations-fees-gnome.trycloudflare.com
->>>>>>> Stashed changes
