@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 handmade-criticism-smith-alcohol.trycloudflare.com
-=======
-scoring-attempts-formed-unity.trycloudflare.com
->>>>>>> Stashed changes
