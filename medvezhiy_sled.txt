@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 wings-sub-symbols-flip.trycloudflare.com
-=======
-tutorial-deaths-mesh-isp.trycloudflare.com
->>>>>>> Stashed changes
