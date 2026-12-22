@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 immigration-messages-tier-dictionaries.trycloudflare.com
-=======
-vpn-radical-dozen-exception.trycloudflare.com
->>>>>>> Stashed changes
