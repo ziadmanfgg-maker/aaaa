@@ -1,1 +1,1 @@
-camp-offer-demographic-mailing.trycloudflare.com
+requests-eds-gamma-cube.trycloudflare.com
